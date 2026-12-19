@@ -1,0 +1,13 @@
+-------------------------------------------------------------------------------
+Test set: in.main.service.Test
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 1.082 s <<< FAILURE! -- in in.main.service.Test
+in.main.service.Test.should minus two numbers -- Time elapsed: 0.912 s <<< FAILURE!
+Condition not satisfied:
+
+result == 20
+|      |
+40     false
+
+	at in.main.service.Test.should minus two numbers(Test.groovy:27)
+
